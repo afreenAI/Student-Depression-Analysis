@@ -7,12 +7,16 @@ The dashboard presents insights across demographic, academic, social, economic, 
 
 ## Dataset Description
 The dataset contains survey-based student information covering factors such as:
-- Demographic information
-- Academic pressure and study satisfaction
-- Financial challenges
-- Social relationships
-- Lifestyle and health-related factors
-- Depression-related responses
+ - Age
+ - Gender
+ - Family Background
+ - Relationship status
+ - CGPA
+ - Marital status
+ - Lifestyle
+ - Friend circle
+ - Health condition
+ - Depression
 
 ## Tools & Technologies
 - **Power BI** – Data visualization and dashboard development
